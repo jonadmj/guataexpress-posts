@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.tile{position:absolute;overflow:hidden;border:10px solid #fff}
+.relief{position:absolute;left:0;right:0;bottom:0;height:360px;display:flex}
+.relief i{flex:1;position:relative;border-right:6px solid rgba(0,0,0,.12)}
+.relief i::before{content:"";position:absolute;left:50%;top:50%;width:90px;height:90px;transform:translate(-50%,-50%) rotate(45deg);border:12px solid rgba(255,255,255,.55)}
+.relief i::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%) rotate(45deg);background:rgba(255,255,255,.75)}
+.fact{position:absolute;left:80px;right:80px;display:flex;gap:30px;align-items:flex-start}
+.fact .ic{flex:none;width:110px;height:110px;border-radius:22px;display:grid;place-items:center;font-size:60px}
+.fact h3{font-family:Anton;text-transform:uppercase;font-size:64px;line-height:1;color:var(--navy2)}
+.fact p{font-size:36px;line-height:1.3;margin-top:10px;color:var(--ink);font-weight:500}
+</style></head><body>
+<section class="s" id="s1" style="background:#fff">
+<div class="bg" style="background-image:url(../../plantillas/carrusel-traslados/fotos/zocalos.jpg);bottom:360px"></div>
+<div class="abs" style="left:0;right:0;top:0;height:990px;background:linear-gradient(180deg,rgba(15,34,56,.92),rgba(15,34,56,.55) 40%,rgba(15,34,56,.1) 70%,rgba(15,34,56,0))"></div>
+<img class="logo" src="../../logo/logo-circular.png" style="top:60px;right:60px">
+<div class="abs mono" style="top:96px;left:70px;color:var(--sun)">Guía de Guatapé</div>
+<div class="abs ant" style="top:150px;left:66px;color:#fff;font-size:150px">¿Qué son<br>los <span style="color:var(--sun)">zócalos</span>?</div>
+<div class="relief"><i style="background:#c8432f"></i><i style="background:#2b9a8a"></i><i style="background:#f2b541"></i><i style="background:#1e3a5f"></i><i style="background:#e4844a"></i></div>
+<div class="swipe mono" style="color:#fff;bottom:400px">Desliza →</div></section>
+<section class="s" id="s2" style="background:var(--cream)"><img class="logo" src="../../logo/logo-circular.png" style="top:60px;right:60px">
+<div class="abs mono" style="top:96px;left:80px;color:var(--red)">Los zócalos en 3 claves</div>
+<div class="abs ser" style="top:130px;left:76px;font-size:110px;color:var(--navy2)">Arte en la pared</div>
+<div class="fact" style="top:360px"><div class="ic" style="background:var(--red)">🎨</div><div><h3>Relieves de colores</h3><p>Decoran la parte baja de las fachadas de las casas del pueblo.</p></div></div>
+<div class="fact" style="top:650px"><div class="ic" style="background:var(--teal)">📖</div><div><h3>Cuentan historias</h3><p>Muestran la vida local, la naturaleza y las tradiciones de Guatapé.</p></div></div>
+<div class="fact" style="top:940px"><div class="ic" style="background:var(--sun)">🏘️</div><div><h3>Cada uno es único</h3><p>Cada zócalo tiene su propio significado.</p></div></div>
+<div class="swipe mono" style="color:var(--navy)">Desliza →</div></section>
+<section class="s" id="s3" style="background:var(--navy2);color:#fff"><img class="logo" src="../../logo/logo-circular.png" style="top:60px;right:60px">
+<div class="abs mono" style="top:96px;left:80px;color:var(--sun)">Tip de viajero</div>
+<div class="abs ser" style="top:150px;left:76px;right:80px;font-size:118px;line-height:1">Pregunta<br>a los locales.</div>
+<div class="abs" style="left:80px;right:80px;top:470px;font-size:46px;line-height:1.35;font-weight:500;opacity:.92">Detrás de cada zócalo hay una historia. La mejor forma de descubrirlo es caminar despacio por las calles y preguntar por la historia que hay detrás.</div>
+<div class="abs hand" style="left:80px;top:860px;font-size:70px;color:var(--sun);rotate:-3deg">no te pierdas la<br>Plazoleta de los Zócalos ✨</div>
+<div class="relief" style="height:200px"><i style="background:#c8432f"></i><i style="background:#2b9a8a"></i><i style="background:#f2b541"></i><i style="background:#1e3a5f"></i><i style="background:#e4844a"></i><i style="background:#c8432f"></i></div>
+<div class="swipe mono" style="color:#fff;bottom:240px">Desliza →</div></section>
+<section class="s" id="s4" style="background:var(--cream)"><img class="logo" src="../../logo/logo-circular.png" style="top:60px;right:60px">
+<div class="abs mono" style="top:96px;left:80px;color:var(--red)">Desde Medellín o el aeropuerto MDE</div>
+<div class="abs ant" style="top:160px;left:76px;font-size:150px;color:var(--navy2)">Ven a verlos<br><span style="color:var(--red)">en persona.</span></div>
+<div class="abs" style="left:80px;right:80px;top:560px;font-size:40px;line-height:1.35;font-weight:500;color:var(--ink)">Te llevamos a Guatapé en SUV privada, con conductor bilingüe, snacks y seguro de viaje incluidos.</div>
+<div class="abs" style="left:80px;top:790px"><div class="wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c-.1-.1-.2-.2-.5-.3z"/></svg> +57 321 729 3431</div></div>
+<div class="relief" style="height:260px"><i style="background:#c8432f"></i><i style="background:#2b9a8a"></i><i style="background:#f2b541"></i><i style="background:#1e3a5f"></i><i style="background:#e4844a"></i></div></section>
+</body></html>
