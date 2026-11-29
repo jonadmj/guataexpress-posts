@@ -19,12 +19,12 @@ Rotar pilares para no repetir. Marcar con ✅ + fecha + enlace cuando se publiqu
 | 4 | Guía | Dónde comer en Guatapé (restaurantes de la guía, 10% OFF) | Carrusel | ✏️ rehacer (al dueño no le gustó el diseño "carta") |
 | 5 | FAQ | ¿Cuánto se tarda del aeropuerto a Guatapé? ¿Y con equipaje? | Imagen | ⚠️ falta dato de duración |
 | 6 | Confianza | Reseñas reales: 5.0 en 94 opiniones | Carrusel | ✅ 2026-11-09 https://www.instagram.com/p/DfhfK2amuwg/ |
-| 7 | Guía | Qué significan los zócalos de Guatapé | Carrusel | 🗓️ borrador 2026-11-25 |
+| 7 | Guía | Qué significan los zócalos de Guatapé | Carrusel | 🗓️ borrador 2026-12-02 |
 | 8 | Experiencias | San Rafael: naturaleza y tranquilidad | Carrusel | ✅ 2026-11-11 https://www.instagram.com/p/Dfmosb0jx4L/ |
 | 9 | Servicio | Traslado privado vs bus: comparación | Carrusel | |
-| 10 | Guía | Plan perfecto de 1 día en Guatapé | Carrusel | 🗓️ borrador 2026-11-27 |
+| 10 | Guía | Plan perfecto de 1 día en Guatapé | Carrusel | 🗓️ borrador 2026-12-04 |
 | 11 | Confianza | Conoce a nuestros conductores | Carrusel | ⚠️ faltan fotos/nombres |
-| 13 | Confianza | Postales: reseñas de C S, Britta, Gabriel y James | Carrusel | 🗓️ borrador 2026-11-23 |
+| 13 | Confianza | Postales: reseñas de C S, Britta, Gabriel y James | Carrusel | 🗓️ borrador 2026-11-30 |
 | 12 | FAQ | Preguntas frecuentes estilo chat (24/7, inglés, maletas, privado) | Carrusel | ✅ 2026-11-20 https://www.instagram.com/p/Df9zynKF_W4/ |
 
 ## Ideas del dueño
